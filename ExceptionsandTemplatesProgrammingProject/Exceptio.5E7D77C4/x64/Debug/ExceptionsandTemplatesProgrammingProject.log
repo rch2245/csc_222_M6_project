@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\RAJA\IDE_and_VCS_Workflow_Project_CSC_222\csc_222_M6_project\ExceptionsandTemplatesProgrammingProject\main.cpp(563,32): warning C4101: 'e': unreferenced local variable
+C:\Users\RAJA\IDE_and_VCS_Workflow_Project_CSC_222\csc_222_M6_project\ExceptionsandTemplatesProgrammingProject\main.cpp(571,32): warning C4101: 'e': unreferenced local variable
+C:\Users\RAJA\IDE_and_VCS_Workflow_Project_CSC_222\csc_222_M6_project\ExceptionsandTemplatesProgrammingProject\main.cpp(589,32): warning C4101: 'e': unreferenced local variable
+C:\Users\RAJA\IDE_and_VCS_Workflow_Project_CSC_222\csc_222_M6_project\ExceptionsandTemplatesProgrammingProject\main.cpp(598,32): warning C4101: 'e': unreferenced local variable
+  AssemblyInfo.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  ExceptionsandTemplatesProgrammingProject.vcxproj -> C:\Users\RAJA\IDE_and_VCS_Workflow_Project_CSC_222\csc_222_M6_project\ExceptionsandTemplatesProgrammingProject\x64\Debug\ExceptionsandTemplatesProgrammingProject.exe
